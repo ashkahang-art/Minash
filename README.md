@@ -1,0 +1,2 @@
+# Minash
+App for miner
